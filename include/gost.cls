@@ -145,7 +145,7 @@
 \def\bib{
     \renewcommand{\refname}{Список использованных источников}
     \addcontentsline{toc}{section}{\refname}
-    \bibliographystyle{include/gost780u}
+    \bibliographystyle{include/gost780u_edu}
     \bibliography{include/lib.bib}
     \setcounter{tpwa}{\value{page}}%
 }
