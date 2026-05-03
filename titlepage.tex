@@ -1,0 +1,82 @@
+% !TeX root     = main.tex
+    
+\begin{center}
+
+    \linespread{1.0}\selectfont
+    % \the\baselineskip
+    форма юр. лица \\
+    \textbf{<<НАЗВАНИЕ ОРГАНИЗАЦИИ>>}    
+    \vspace{1em}
+
+    подразделение
+\end{center}
+
+
+
+% \noindent \underline{Test} \hrulefill\clap{John Doe}\hrulefill Test
+% Test
+
+\noindent 
+\begin{flushright} 
+\begin{tabularx}{8cm}{X}
+    К ЗАЩИТЕ ДОПУСТИТЬ \\
+    Руководитель направления\\
+    <<\uline{\dots\hfill}>>\\
+    \uline{\hfill \clap{к.ф.-м.н.}\hfill} \\
+    \uline{\hfill Руководитель} \\
+    <<\uline{\qquad}>>\uline{\hfill}20\uline{\quad}г.
+\end{tabularx}
+\end{flushright}
+
+\begin{center}
+
+    {
+    \linespread{1.0}\selectfont
+    \large\printtitle
+    
+
+    Вид работы
+
+    дополнительная информация}
+\end{center}
+
+\vspace{1em}
+
+\makeatletter
+{
+\linespread{1.0}\selectfont
+\ifx\@advisor\@empty
+\noindent\begin{tabularx}{\linewidth}{X@{\quad}@{\quad}X}
+                                                                & Студент \\
+                                                                & \uline{\makebox[8em]{}} \printauthor  \\
+                                                                & <<\uline{\qquad}>>\uline{\makebox[7em]{}}20\uline{\quad}г. \\
+                                                                &   \\
+                                                                & Руководитель \\
+                                                                & \uline{\hfill \clap{\printsupervisorreg}\hfill} \\
+                                                                & \uline{\makebox[8em]{} }\printsupervisor \\
+                                                                & <<\uline{\qquad}>>\uline{\makebox[7em]{}}20\uline{\quad}г.
+\end{tabularx}
+\else
+\noindent\begin{tabularx}{\linewidth}{X@{\quad}@{\quad}X}
+    СОГЛАСОВАНО                                                 & \\
+    Научный консультант                                         & Студент \\
+    \uline{\hfill \clap{\printadvisorreg}\hfill}                & \uline{\makebox[8em]{}} \printauthor  \\
+    \uline{\makebox[7em]{}  \hfill}  \printadvisor              & <<\uline{\qquad}>>\uline{\makebox[7em]{}}20\uline{\quad}г. \\
+    <<\uline{\qquad}>>\uline{\makebox[7em]{}}20\uline{\quad}г.  &   \\
+                                                                & Руководитель \\
+                                                                & \uline{\hfill \clap{\printsupervisorreg}\hfill} \\
+                                                                & \uline{\makebox[8em]{} }\printsupervisor \\
+                                                                & <<\uline{\qquad}>>\uline{\makebox[7em]{}}20\uline{\quad}г.
+\end{tabularx}
+\fi
+}
+\makeatother
+
+
+\vfill
+\begin{center}
+    Город год г.
+\end{center}
+\thispagestyle{empty}
+\newpage
+

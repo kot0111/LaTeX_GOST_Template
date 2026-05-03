@@ -1,0 +1,64 @@
+% !TeX root     = main.tex
+
+\section{ОФОРМЛЕНИЕ МАТЕМАТИЧЕСКИХ ВЫРАЖЕНИЙ}
+
+Динамика абстрактной нелинейной системы описывается следующим векторно-матричным уравнением:
+                
+\begin{equation}
+    A(x)\ddot{x} + B(x, \dot{x})\dot{x} + C(x) = D(x)u,
+    \label{eq:generic_model}
+\end{equation}
+\begin{tabbing}
+        \hspace*{0em}\= \hspace*{2em} \= \kill 
+        \> где \> \(x =  \left[x_1,\, x_2,\, \dots,\, x_n\right]^T\) -- вектор состояния системы,\\
+        \>     \> \(A(x)\) -- симметричная положительно определенная матрица, \\
+        \>     \> \(B(x, \dot{x})\) -- матрица диссипативных сил,\\ 
+        \>     \> \(C(x)\) -- вектор потенциальных сил.
+\end{tabbing}
+
+Как видно из примера \ref{eq:generic_model}, выполнено корректное выравнивание расшифровок переменных по ГОСТ.
+
+\section{ОФОРМЛЕНИЕ ТАБЛИЦ И РИСУНКОВ}
+
+Пример оформления приведен в таблице \ref{tbl:example_params}.
+
+\begin{table}[!ht]
+    \caption{Пример таблицы с многоуровневым заголовком}
+    \begin{tabular}{|>{\centering}m{14em}|>{\centering}m{5em}|>{\centering}m{4em}|c|}
+        \hline
+            \multirow{2}{6em}{\centering Категория} &  \multicolumn{3}{ c|}{Подкатегории элементов}\\
+            \cline{2-4}
+            & Тип А & Тип Б & Тип В\\
+            \hline
+            Параметр 1, ед. изм. & \(p_{a1} = 5\) & \(p_{b1} = 15\) & \(p_{v1} = 10\) \\
+            \hline
+            Параметр 2, ед. изм. & \(p_{a2} = 0,5\)& \(p_{b2} = 1\) & \(p_{v2} = 0,5\) \\
+            \hline
+            Параметр 3 & \(p_{a3} = 1\) & & \\
+            \hline
+            Общая характеристика & \multicolumn{3}{ c |}{\(K_{total}\)}\\
+        \hline
+    \end{tabular}
+    \label{tbl:example_params}
+\end{table}
+
+\subsection{Использование графических макросов и вставка изображений}
+Класс документа настроен для работы с пакетом \texttt{tikz}. 
+
+На рисунке \ref{fig:example_pic} приведен пример иллюстрации.
+\begin{figure}[!ht]
+    \centering
+    \includegraphics[width=0.6\textwidth]{placeholder.png}
+    \caption{Пример оформления иллюстрации}
+    \label{fig:example_pic}
+\end{figure}
+
+\subsubsection{Другие функции} 
+
+Пример ссылок на библиографию на русском и английском языках: \cite{english_article_example, russian_book_example}. Источники берутся из файла lib.bib. Сортировка выполняется в порядке 
+упоминания в тексте. Не упомянутые источники не отображаются.
+
+\appendixsection[(обязательное)]{Пример оформления приложения}
+
+Вся дальнейшая нумерация учитывает индекс приложения 
+

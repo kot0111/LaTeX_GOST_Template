@@ -1,0 +1,66 @@
+\documentclass[a4paper, 14pt, titlepage]{include/gost}
+
+\usepackage{graphicx}
+\graphicspath{ {./figures/} }
+\usepackage{xpatch}
+
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{tikz}
+
+\newcommand*{\yellowemph}[1]{%
+  \tikz[baseline=(X.base)] \node[rectangle, fill=yellow, rounded corners, inner sep=0.3mm] (X) {#1};%
+}
+% \usetikzlibrary{angles, quotes}
+
+
+\author{А.А. Автор}
+\title{ТЕМА}
+
+\supervisor{Руководитель}
+\supervisorreg{профессор, д.т.н.}
+\advisor{Консультант}
+\advisorreg{поля пропадают если не объявлен}
+
+\begin{document}
+
+\include{titlepage.tex}
+
+\section*{Реферат}
+
+Выпускная квалификационная работа, \total{tpwa} страниц, \total{totpics} рисунка, 
+\total{tottables} таблица, \total{citnum} источника.
+
+КЛЮЧЕВЫЕ СЛОВА: КЛЮЧЕВЫЕ СЛОВА
+
+В текущей версии отсутствует автоматическое согласование слов с числами в указании общего количества. Страницы считаются без учета приложений.
+
+\dots
+
+\newpage
+
+% \include{the_abstract_en.tex}
+
+% \section*{Перечень сокращений, обозначений, терминов и определений}
+% \newpage
+\tableofcontents
+\newpage
+
+
+\addcontentsline{toc}{section}{Введение}
+\section*{Введение}
+
+\newpage
+
+\include{chapter1.tex}
+
+% !TeX root     = main.tex
+
+\addcontentsline{toc}{section}{Заключение}
+\section*{Заключение}
+
+\newpage
+
+\bib % Вставка библиографии из документа lib.bib
+
+\end{document}
